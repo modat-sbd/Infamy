@@ -1,0 +1,19 @@
+name: Idea
+description: Suggest something new for Infamy.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Infamy aims to feel as if it could always have been part of Minecraft. Ideas in that spirit fit best.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What it is, and what would happen in game.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the game better?
