@@ -1,0 +1,53 @@
+name: Crash
+description: The game crashed or wouldn't start, with Infamy installed.
+labels: [crash]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A crash report is what makes a crash fixable, so please include it.
+  - type: input
+    id: version
+    attributes:
+      label: Infamy version
+      placeholder: "0.28.1"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft, Fabric Loader and Fabric API versions
+      placeholder: "Minecraft 26.2, Fabric Loader 0.19.5, Fabric API 0.161.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: when
+    attributes:
+      label: When did it crash?
+      options:
+        - When starting the game
+        - When loading or creating a world
+        - While playing
+        - When joining a server or LAN world
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing when it crashed?
+    validations:
+      required: true
+  - type: input
+    id: crashlog
+    attributes:
+      label: Crash report link
+      description: "Upload the newest file in your crash-reports folder (or logs/latest.log if there isn't one) to https://mclo.gs and paste the link. In Prism Launcher you can use Minecraft Log, then Upload."
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: Your other mods, or "none".
+    validations:
+      required: true
