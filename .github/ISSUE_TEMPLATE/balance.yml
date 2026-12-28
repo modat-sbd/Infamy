@@ -1,0 +1,44 @@
+name: Balance
+description: Something works, but feels too hard, too easy, too slow or too fast.
+labels: [balance]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Infamy version
+      placeholder: "0.28.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Peaceful
+        - Easy
+        - Normal
+        - Hard
+    validations:
+      required: true
+  - type: input
+    id: length
+    attributes:
+      label: Game length and players
+      description: The game length you picked, and how many people play in the world.
+      placeholder: "Normal length, 3 players"
+  - type: textarea
+    id: what
+    attributes:
+      label: What feels off?
+      description: What happened, how often, and how it felt. Numbers help (how many mobs, how many days in).
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would feel better?
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings you've changed
+      description: Anything you changed in config/infamy.json, or "none".
